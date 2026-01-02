@@ -1,0 +1,10 @@
+ChromeDriver = D:\\SeleniumCompleteProgramm\\ObjectRepositriesForSauceLab\\ChromeBrowserJars\\chromedriver.exe
+EdgeDriver   = D:\\SeleniumCompleteProgramm\\ObjectRepositriesForSauceLab\\EdgeDriverJars\\msedgedriver.exe
+FirefoxDriver= D:\\SeleniumCompleteProgramm\\ObjectRepositriesForSauceLab\\FireFoxDriverJars\\geckodriver.exe
+baseUrl = https://accounts.saucelabs.com/am/XUI/#login/
+
+Uname  =  idToken1
+Pword  =  idToken2
+SignInbtn =//input[@id='loginButton_0']
+
+FileLocation = D:\\SeleniumCompleteProgramm\\ObjectRepositriesForSauceLab\\xlsxTestData\\DataTest.xlsx
